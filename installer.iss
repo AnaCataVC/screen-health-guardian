@@ -2,7 +2,7 @@
 ; Generates a professional Windows installer.
 
 #ifndef MyAppVersion
-#define MyAppVersion "2.3.1"
+#define MyAppVersion "2.3.2"
 #endif
 
 [Setup]
